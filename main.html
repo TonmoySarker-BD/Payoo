@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome Payoo Bank</title>
+
+    <!-- Daisy UI  + Tailwind CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.23/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        clifford: '#da373d',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-slate-800">
+    <section class="max-w-md min-h-screen mx-auto py-6 bg-gray-200">
+        <header>
+            <nav class="flex justify-around items-center">
+                <img src="./assets/Group.png" alt="" class="w-16">
+                <div>
+                    <h1 class="text-3xl font-bold">$ <span id="main-balance">4500</span> </h1>
+                    <p class="border border-black rounded p-2">Available Balance</p>
+                </div>
+                <button class="btn">Log Out</button>
+            </nav>
+        </header>
+        <main>
+            <section class="mt-5 px-2">
+                <h1 class="text-2xl font-bold mb-2">Welcome to Payoo!</h1>
+                <p>Enjoy easy and convenient financial services with us. Cash out charge is low and</p>
+
+                <div class="cards grid grid-cols-3 gap-2 mt-2 p-2">
+                    <div id="add-money-box" class="box cursor-pointer border border-black p-4 text-center rounded-sm">
+                        <img src="./assets/wallet1.png" alt="" class="w-8 mx-auto">
+                        <h3>Add Money</h3>
+                    </div>
+                    <div id="cash-out-box" class="box cursor-pointer border border-black p-4 text-center rounded-sm">
+                        <img src="./assets/purse1.png" alt="" class="w-8 mx-auto">
+                        <h3>Cash Out</h3>
+                    </div>
+                    <div class="box cursor-pointer border border-black p-4 text-center rounded-sm">
+                        <img src="./assets/money1.png" alt="" class="w-8 mx-auto">
+                        <h3>Pay Bill</h3>
+                    </div>
+                    <div class="box cursor-pointer border border-black p-4 text-center rounded-sm">
+                        <img src="./assets/wallet1.png" alt="" class="w-8 mx-auto">
+                        <h3>Transfer</h3>
+                    </div>
+                    <div class="box cursor-pointer border border-black p-4 text-center rounded-sm">
+                        <img src="./assets/wallet1.png" alt="" class="w-8 mx-auto">
+                        <h3>Get Bonus</h3>
+                    </div>
+
+                    <div class="box cursor-pointer border border-black p-4 text-center rounded-sm">
+                        <img src="./assets/wallet1.png" alt="" class="w-8 mx-auto">
+                        <h3>Transactions</h3>
+                    </div>
+                </div>
+
+                <section id="add-money-section">
+                    <div class="">
+                        <div class="hero-content flex-col lg:flex-row-reverse">
+                            <div class="card  w-full max-w-sm shrink-0 shadow-2xl">
+                                <div class="text-center pt-4">
+                                    <h1 class="text-5xl font-bold">Add Money</h1>
+                                </div>
+                                <form class="card-body">
+                                    <select class="select select-bordered w-full max-w-xs">
+                                        <option disabled selected>Select Bank</option>
+                                        <option value="bkash">Bkash</option>
+                                        <option value="nagad">Nagad</option>
+                                        <option value="dbbl">DBBL</option>
+                                    </select>
+
+
+                                    <div class="form-control">
+                                        <label class="label">
+                                            <span class="label-text">Mobile Number</span>
+                                        </label>
+                                        <input id="account-number" value="01701521921" type="number" placeholder="Enter Your Number"
+                                            class="input input-bordered" required />
+                                    </div>
+                                    <div class="form-control">
+                                        <label class="label">
+                                            <span class="label-text">Amount</span>
+                                        </label>
+                                        <input id="amount" value="" type="number" placeholder="Enter Amount"
+                                            class="input input-bordered" required />
+                                    </div>
+                                    <div class="form-control">
+                                        <label class="label">
+                                            <span class="label-text">PIN</span>
+                                        </label>
+                                        <input id="pin-number" value="1234" type="text" placeholder="Enter 4 Digit PIN" class="input input-bordered"
+                                            required />
+                                    </div>
+                                    <div class="form-control mt-6">
+                                        <button id="add-money" class="btn btn-primary">Add Money</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="cash-out-section">
+                    <div class="">
+                        <div class="hero-content flex-col lg:flex-row-reverse">
+                            <div class="card  w-full max-w-sm shrink-0 shadow-2xl">
+                                <div class="text-center pt-4">
+                                    <h1 class="text-5xl font-bold">Cash Out</h1>
+                                </div>
+                                <form class="card-body">
+                                    
+                                    <div class="form-control">
+                                        <label class="label">
+                                            <span class="label-text">Agent Number</span>
+                                        </label>
+                                        <input id="account-number" value="01701521921" type="number" placeholder="Enter Your Number"
+                                            class="input input-bordered" required />
+                                    </div>
+                                    <div class="form-control">
+                                        <label class="label">
+                                            <span class="label-text">Amount</span>
+                                        </label>
+                                        <input id="cashOut-amount" value="" type="number" placeholder="Enter Amount"
+                                            class="input input-bordered" required />
+                                    </div>
+                                    <div class="form-control">
+                                        <label class="label">
+                                            <span class="label-text">PIN</span>
+                                        </label>
+                                        <input id="pin-number" value="1234" type="text" placeholder="Enter 4 Digit PIN" class="input input-bordered"
+                                            required />
+                                    </div>
+                                    <div class="form-control mt-6">
+                                        <button id="Cash-Out" class="btn btn-primary">Cash Out</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </section>
+        </main>
+
+    </section>
+
+
+    <script src="./JS/add-money.js"></script>
+    <script src="./JS/cashout.js"></script>
+    <script src="./JS/toggle.js"></script>
+</body>
+
+</html>
